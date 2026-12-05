@@ -83,7 +83,7 @@ apps/{id}/
 | `login-helper` | 에듀나비 | kit 0.6.0(+ Velopack 다리 판) — R2 업로드·페이지 배포 (2026-10-12). 같은 경로, 아래 ‘에듀나비’ |
 | `edu-dic` | 어린이 쉬운 사전 | **kit 0.6.0(다리 판) 배포됨 (2026-10-12)** — R2 `apps/edu-dic/`, dic.dgedu.link 단추는 `…/edu-dic/setup`. 옛 `edu-dic-downloads` 는 다리 판 객체만 남겨 0.6.2 뒤 비움. 안내·단추는 dic.dgedu.link (`dgedu-dic/docs/plan-desktop-kit.md`) |
 | `notion-sync` | 노션 폴더 동기화 | **kit 0.1.0 배포됨 (2026-10-19)** — R2 `apps/notion-sync/`, 안내 `/apps/notion-sync/`(유틸리티 › 노션도구). 아래 ‘노션 폴더 동기화’ |
-| `edu-team` | 에듀팀 데스크탑 | kit 0.8.0 배포(2026-10-12). 안내·단추는 team.dgedu.link 마이페이지. 옛 `edu-team-downloads` 는 다리 판 기간 유지 |
+| `edu-team` | 에듀팀 데스크탑 | **닫음 (2026-12-06)** - 에듀팀 서비스 파기. R2 `apps/edu-team/`·옛 `edu-team-downloads` 버킷 삭제, 함수 허용 목록에서 뺌(`/downloads/apps/edu-team/*` 404). 기록: `dgedu-team/docs/close-2026-12-06.md` |
 | `rec-note` | Rec Note | **kit 0.6.0 배포됨 (2026-10-31)** — R2 `apps/rec-note/`, 안내 `/apps/rec-note/`(교육 › 업무경감). 아래 ‘Rec Note’ |
 | `font-manager` | 글꼴 돋보기 | kit 0.1.0 준비 (2026-11-15) — 함수 허용 목록·apps.json·안내 `/apps/font-manager/`(응용프로그램). R2 업로드·사이트 배포 전. 아래 ‘글꼴 돋보기’ |
 | (`music-to-score`) | 악보 만들기 | byeduin 계열 — 준비만, 아직 배포 안 함 |
@@ -162,6 +162,8 @@ apps/font-manager/
 - [ ] main 병합·Pages 배포, R2 첫 업로드 0.1.0 (운영자 확인 뒤)
 
 ## 에듀팀 데스크탑 (`edu-team`) — 공용 모듈 DesktopKit (2026-10-11)
+
+> **닫음 (2026-12-06)**: 에듀팀 서비스를 파기하면서 아래 R2 파일·옛 버킷을 모두 지웠다. 아래는 기록으로만 둔다.
 
 옛 방식(team.dgedu.link Worker + R2 `edu-team-downloads`, 폴더 바꿔치기)에서 옮겨 온다. 계획: `DGEDU-LINK/dgedu-team/docs/plan-2026-10-11-desktop-kit.md`.
 
